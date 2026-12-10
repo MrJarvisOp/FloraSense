@@ -391,7 +391,7 @@ class FloraSenseApp:
             messagebox.showerror("Error", str(exc))
 
 
-def main() -> None:
+def main() -> None: 
     root = tk.Tk()
     FloraSenseApp(root)
     root.mainloop()

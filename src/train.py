@@ -39,7 +39,7 @@ def load_split(split_dir: Path) -> tuple[np.ndarray, np.ndarray, list[str]]:
     classes = [d.name for d in class_dirs]
 
     X_list: list[np.ndarray] = []
-    y_list: list[int] = []
+    y_list: list[int] = [] 
 
     for label_idx, class_dir in enumerate(class_dirs):
         for img_path in sorted(class_dir.iterdir()):

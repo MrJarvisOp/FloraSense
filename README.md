@@ -66,8 +66,10 @@ FloraSense/
 
 ## Benchmark Snapshot (Current Baseline)
 
+```text
 - Overall Test Accuracy: ~94.26% across the 5-class subset
 - Per-Class Highlights: Strong classification on Tomato_healthy, Potato___Early_blight, Tomato_Early_blight, and Potato___Late_blight, with lighter sample counts on Potato___healthy.
+```
 
 ## Setup & Run Guide (Windows PowerShell)
 
