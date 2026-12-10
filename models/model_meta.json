@@ -1,0 +1,14 @@
+{
+  "project": "FloraSense",
+  "mode": "offline-lightweight-edge",
+  "num_classes": 5,
+  "classes": [
+    "Potato___Early_blight",
+    "Potato___healthy",
+    "Potato___Late_blight",
+    "Tomato_Early_blight",
+    "Tomato_healthy"
+  ],
+  "feature_dim": 52,
+  "bundle_file": "models\\florasense_edge_bundle.npz"
+}

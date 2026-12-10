@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+myenv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset (keep raw & split local)
+data/raw/
+data/split/
+
+# IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Build / temp artifacts
+*.egg-info/
+dist/
+build/

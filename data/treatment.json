@@ -1,0 +1,27 @@
+{
+  "Potato___Early_blight": {
+    "status": "Diseased (Early Blight)",
+    "summary": "Older leaves may show concentric dark spots with a target-like appearance.",
+    "action": "Remove affected leaves, avoid overhead watering, and consult local agricultural extension or crop experts for guidance."
+  },
+  "Potato___Late_blight": {
+    "status": "Diseased (Late Blight - High Alert)",
+    "summary": "Fast-spreading dark water-soaked lesions and white fungal growth may appear.",
+    "action": "Isolate infected plants promptly, reduce excess moisture in the field, and seek immediate agronomist or extension advice."
+  },
+  "Potato___healthy": {
+    "status": "Healthy",
+    "summary": "No clear visual symptoms of blight are visible on the leaf.",
+    "action": "Maintain normal irrigation, balanced nutrition, and routine field monitoring."
+  },
+  "Tomato_Early_blight": {
+    "status": "Diseased (Early Blight)",
+    "summary": "Lower leaves may develop brown bull's-eye spots surrounded by yellowing.",
+    "action": "Prune infected foliage, improve plant spacing and airflow, and follow recommended care from a local agricultural expert."
+  },
+  "Tomato_healthy": {
+    "status": "Healthy",
+    "summary": "The tomato leaf appears healthy with no obvious disease symptoms.",
+    "action": "Continue regular watering along with routine pest and disease checks."
+  }
+}
