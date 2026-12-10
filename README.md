@@ -48,11 +48,70 @@ FloraSense/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+```
 
 ## Supported Classes
 
+```text
 Potato___Early_blight
 Potato___healthy
 Potato___Late_blight
 Tomato_Early_blight
 Tomato_healthy
+```
+
+## Benchmark Snapshot (Current Baseline)
+
+Overall Test Accuracy: ~94.26% across the 5-class subset
+Per-Class Highlights: Strong classification on Tomato_healthy, Potato___Early_blight, Tomato_Early_blight, and Potato___Late_blight, with lighter sample counts on Potato___healthy.
+
+## Setup & Run Guide (Windows PowerShell)
+
+### 1. Create and activate virtual environment
+
+```text
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+```
+
+### 2. Install dependencies
+
+```text
+python -m pip install -r .\requirements.txt
+```
+
+### 3. Prepare train / validation / test split
+
+```text
+python .\src\prepare_data.py
+```
+
+### 4. Train the lightweight model
+
+```text
+python .\src\train.py
+```
+
+### 4. Evaluate on the test set
+
+```text
+python .\src\evaluate.py
+```
+
+### 5. Generate sample heatmap
+
+```text
+python .\src\gradcam.py
+```
+
+### 6. Export lightweight edge bundle
+
+```text
+python .\src\export_light.py
+```
+
+### 7. Launch the desktop application
+
+```text
+python .\app\app.py
+```
