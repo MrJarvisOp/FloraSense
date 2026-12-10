@@ -2,6 +2,10 @@
 
 **FloraSense** is a lightweight, offline-first plant disease classification and visual explainability project designed for low-resource and edge environments. Built with **Python**, **OpenCV**, and **NumPy**, it avoids heavy deep learning runtimes and GPU dependencies while still providing real-time leaf inspection, saliency heatmaps, and English crop-care advisories.
 
+## UI Preview
+
+![FloraSense Desktop UI](assets/ui_preview.png)
+
 ## How It Works (Architecture & Pipeline)
 
 1. **Dataset Preparation (`src/prepare_data.py`)**
